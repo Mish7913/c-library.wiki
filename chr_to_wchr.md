@@ -1,5 +1,5 @@
 :octocat: [c-library](https://github.com/Mish7913/c-library/wiki) / [chr.h](https://github.com/Mish7913/c-library/wiki/chr.h) / **chr_to_wchr**
-###### chr_to_wchr(const char * s);
+###### chr_to_wchr(const char * chr);
 > _Convert multi byte char to wchar_t._
 
 ***
