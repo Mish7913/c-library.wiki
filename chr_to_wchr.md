@@ -14,7 +14,7 @@
 
 int main (){
 	char * text = "Χαίρετε";
-	wchar_t wchr = chr_to_wchr(text);
+	wchar_t * wchr = chr_to_wchr(text);
 	wprintf(wchr);
 }
 ```
